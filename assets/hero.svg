@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#72bad1"/><stop offset=".68" stop-color="#d8edf0"/><stop offset="1" stop-color="#f6e6c5"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#55c5d1"/><stop offset="1" stop-color="#168c9c"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1250" cy="180" r="72" fill="#fff4bd" opacity=".9"/>
+  <path d="M0 520C280 470 500 520 770 490c270-30 510-20 830 15v395H0z" fill="url(#sea)"/>
+  <path d="M0 575c220-30 420 30 650 0s410-10 950 35" fill="none" stroke="#d5f1ef" stroke-width="12" opacity=".65"/>
+  <path d="M0 680c260-46 520 38 790 4 280-36 520 10 810 20v196H0z" fill="#d8c98d"/>
+  <g fill="#18533d">
+    <path d="M1260 640c-25-210 20-335 146-455-98 45-172 124-206 245-20-160 25-280 147-390-145 68-228 186-242 346-49-94-125-151-226-177 106 72 166 155 187 249-76-55-159-79-249-72 107 38 176 96 226 180z"/>
+  </g>
+  <g fill="#f3b98a" stroke="#604d38" stroke-width="8">
+    <path d="M1050 610c-70 30-100 95-105 170h270c-8-80-48-144-165-170z"/>
+    <circle cx="1128" cy="567" r="36"/>
+  </g>
+  <g fill="#fff" opacity=".7"><ellipse cx="300" cy="190" rx="150" ry="24"/><ellipse cx="720" cy="120" rx="210" ry="30"/></g>
+</svg>

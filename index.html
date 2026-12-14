@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VisaTrip — оформление виз, авиабилетов и туров в Бишкеке">
+  <title>VisaTrip — визы и путешествия</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="VisaTrip на главную">
+        <span class="brand-mark">V</span>
+        <span>Visa<span>Trip</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#destinations">Направления</a>
+        <a href="#process">Как работаем</a>
+        <a href="#reviews">Отзывы</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-phone" href="tel:+996755283996">+996 755 28-39-96</a>
+        <a class="button button-small" href="#contact">Получить консультацию</a>
+        <button class="menu-button" id="menuButton" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Ваше путешествие начинается здесь</div>
+          <h1>Визы без стресса.<br><em>Мечты без границ.</em></h1>
+          <p>Оформляем визы, подбираем авиабилеты и создаём путешествия мечты. Быстро, прозрачно и с гарантией внимания к каждой детали.</p>
+          <div class="hero-actions">
+            <a class="button" href="#contact">Подобрать решение <b>→</b></a>
+            <a class="text-link" href="tel:+996755283996"><span class="phone-icon">☎</span> Позвонить сейчас</a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatars">
+              <span>А</span><span>М</span><span>Ю</span>
+            </div>
+            <div>
+              <div class="stars">★★★★★</div>
+              <strong>5.0</strong> <span>по отзывам клиентов</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="consult-card" id="contact">
+          <div class="consult-head">
+            <span class="consult-icon">✦</span>
+            <div>
+              <small>Бесплатная консультация</small>
+              <strong>Куда хотите поехать?</strong>
+            </div>
+          </div>
+          <form id="consultForm">
+            <label>
+              <span>Страна назначения</span>
+              <select name="country" required>
+                <option value="">Выберите страну</option>
+                <option>Италия</option><option>Финляндия</option><option>Испания</option>
+                <option>Германия</option><option>Франция</option><option>Чехия</option>
+                <option>Швеция</option><option>Великобритания</option><option>Китай</option>
+                <option>Другая страна</option>
+              </select>
+            </label>
+            <label>
+              <span>Телефон или WhatsApp</span>
+              <input type="tel" name="phone" placeholder="+996 ___ ___ ___" required>
+            </label>
+            <button class="button button-wide" type="submit">Отправить заявку <b>→</b></button>
+          </form>
+          <p class="form-note"><span>●</span> Обычно отвечаем за 15 минут</p>
+        </aside>
+      </div>
+      <div class="hero-marquee" aria-hidden="true">
+        <div>
+          Италия <i>✦</i> Финляндия <i>✦</i> Испания <i>✦</i> Германия <i>✦</i>
+          Франция <i>✦</i> Чехия <i>✦</i> Великобритания <i>✦</i> Швеция
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>20+</strong><span>отзывов клиентов</span></div>
+        <div><strong>30+</strong><span>стран доступны</span></div>
+        <div><strong>5.0</strong><span>средняя оценка</span></div>
+        <div><strong>15</strong><span>минут до ответа</span></div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow dark"><span></span> Что мы можем сделать для вас</div>
+            <h2>Все для лёгкого<br><em>путешествия</em></h2>
+          </div>
+          <p>Берём на себя сложные вопросы оформления, чтобы вы могли сосредоточиться на самом приятном — предстоящей поездке.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card featured">
+            <span class="card-number">01</span>
+            <div class="service-icon">◎</div>
+            <h3>Оформление виз</h3>
+            <p>Консультация, проверка документов, заполнение анкеты и запись в визовый центр.</p>
+            <a href="#contact">Подробнее <b>→</b></a>
+          </article>
+          <article class="service-card">
+            <span class="card-number">02</span>
+            <div class="service-icon">✈</div>
+            <h3>Авиабилеты</h3>
+            <p>Подберём удобные рейсы с выгодной стоимостью и оптимальными пересадками.</p>
+            <a href="#contact">Подробнее <b>→</b></a>
+          </article>
+          <article class="service-card">
+            <span class="card-number">03</span>
+            <div class="service-icon">⌂</div>
+            <h3>Турагентство</h3>
+            <p>Подготовим индивидуальный маршрут и заботливо оформим все детали поездки.</p>
+            <a href="#contact">Подробнее <b>→</b></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section destinations" id="destinations">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow dark"><span></span> Популярные направления</div>
+            <h2>Выберите свою<br><em>следующую точку</em></h2>
+          </div>
+          <a class="outline-link" href="#contact">Все страны <b>→</b></a>
+        </div>
+        <div class="country-grid">
+          <article class="country-card country-italy"><div><span>Европа</span><h3>Италия</h3></div></article>
+          <article class="country-card country-france"><div><span>Европа</span><h3>Франция</h3></div></article>
+          <article class="country-card country-japan"><div><span>Азия</span><h3>Япония</h3></div></article>
+          <article class="country-card country-greece"><div><span>Европа</span><h3>Греция</h3></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="container process-grid">
+        <div class="process-photo">
+          <div class="process-badge"><strong>5.0</strong><span>★★★★★</span></div>
+        </div>
+        <div class="process-copy">
+          <div class="eyebrow"><span></span> Просто и понятно</div>
+          <h2>От мечты до отпуска<br><em>в 4 шага</em></h2>
+          <ol class="steps">
+            <li><span>1</span><div><h3>Связь с консультантом</h3><p>Расскажите, куда хотите отправиться и какие задачи нужно решить.</p></div></li>
+            <li><span>2</span><div><h3>Подготовка документов</h3><p>Мы составим понятный список и проверим готовый пакет.</p></div></li>
+            <li><span>3</span><div><h3>Подача и ожидание</h3><p>Запишем вас в центр и будем держать в курсе процесса.</p></div></li>
+            <li><span>4</span><div><h3>Готовы к путешествию</h3><p>Получите документы и отправляйтесь в путешествие своей мечты.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow dark"><span></span> Истории клиентов</div>
+            <h2>Нам доверяют —<br><em>нам пишут</em></h2>
+          </div>
+          <div class="review-score"><strong>5.0</strong><div><span>★★★★★</span><small>20 отзывов</small></div></div>
+        </div>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-top"><div class="review-avatar">ЮП</div><div><h3>Юлия П.</h3><small>3 отзыва</small></div><time>17 июля 2026</time></div>
+            <div class="stars">★★★★★</div>
+            <p>Покупали страховку для подачи на шенгенскую визу, оформили всё быстро и качественно. Рекомендую.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-top"><div class="review-avatar warm">А</div><div><h3>Алю :)</h3><small>5 отзывов</small></div><time>15 мая 2026</time></div>
+            <div class="stars">★★★★★</div>
+            <p>Обратилась в VisaTrip, всё понравилось. Всё объяснили спокойно и понятно, постоянно были на связи.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <div class="eyebrow"><span></span> Готовы лететь?</div>
+          <h2>Расскажите о своей мечте</h2>
+        </div>
+        <a class="button button-light" href="https://wa.me/996755283996" target="_blank" rel="noopener">Написать в WhatsApp <b>→</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#"><span class="brand-mark">V</span><span>Visa<span>Trip</span></span></a>
+        <p>Оформление виз, авиабилетов и туров в Бишкеке.</p>
+      </div>
+      <div><h3>Адрес</h3><p>проспект Чынгыза Айтматова, 413<br>Ленинский район, 1 этаж, кабинет 6</p></div>
+      <div><h3>Контакты</h3><a href="tel:+996755283996">+996 755 28-39-96</a><a href="mailto:visatripkg@gmail.com">visatripkg@gmail.com</a></div>
+      <div><h3>Время работы</h3><p>Ежедневно<br>с 09:00 до 18:00</p></div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:+996755283996">Позвонить</a>
+    <a href="https://wa.me/996755283996" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div class="toast" id="toast">Заявка отправлена! Мы скоро свяжемся с вами.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
